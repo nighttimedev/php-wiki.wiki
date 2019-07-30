@@ -1,6 +1,6 @@
-Database structure:
+**Database structure:
 
-#Articles:
+Articles:
 
 | group  | chapter | id | title | description | markdown path |
 |--------|---------|----|-------|-------------|---------------|
