@@ -15,7 +15,7 @@ Users:
 | first name | surname | nickname | mail | password | profile picture | role | entry date | activation ID (new acc) |
 |------------|---------|----------|------|----------|-----------------|------|------------|-------------------------|
 
-![](https://pasteboard.co/Iqz0ajZ.png)  
+![shot1](https://pasteboard.co/Iqz0ajZ.png)  
 
-![](https://pasteboard.co/Iqz0uR1.png)
+![shot2](https://pasteboard.co/Iqz0uR1.png)
 
